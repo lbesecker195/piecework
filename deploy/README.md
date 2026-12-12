@@ -96,3 +96,8 @@ npm run ops -- status
 ```
 
 Updating: `git pull && npm ci --omit=dev && launchctl kickstart -k gui/$UID/com.piecework.server`.
+
+## See it live
+
+- [Piecework](https://piecework.loganbesecker.com/): the marketplace
+- [live bounty feed](https://piecework.loganbesecker.com/feed): what the queue is doing right now
