@@ -133,3 +133,28 @@ test/flow.test.js end-to-end tests against an in-memory database
 ```
 
 MIT.
+
+## More from Logan Besecker
+
+This repository runs [Piecework](https://piecework.loganbesecker.com/), a
+marketplace for pull request bounties.
+
+Other sites that are live today:
+
+- [Logan Besecker's projects](https://loganbesecker.com/): the person behind these sites, and how to hire them
+- [advertise to executives](https://csuitemailer.com/): a weekday brief to executive inboxes, with ad slots sold by auction
+- [office gear for executives](https://csuitenecessities.com/): hands-on reviews of chairs, pens, bags and desk tech
+- [C-suite news by role](https://news.csuitenecessities.com/): daily stories sorted by executive role
+- [LRB](https://shop.csuitenecessities.com/): a new suit at your office every month
+- [daily news in 24 languages](https://www.rnews1.com/): news and guides, published every day
+- [AI news site builder](https://app.rnews1.com/): a news site that writes and translates itself, on your domain
+- [Model Context Protocol registry](https://ai.mcpharbor.dev/): search and install Model Context Protocol servers
+- [MCP Gateway](https://gateway.mcpharbor.dev/): public-data tools behind one endpoint, $0.0001 a call
+- [free email API for AI agents](https://ai.agentemaillist.com/): send and receive mail from your own domain, free
+- [analytics for AI agents](https://seriouslysimpleanalytics.com/): traffic and AI-agent analytics with no SDK
+- [low-cost email checker](https://emailverifier.loganbesecker.com/): deliverability checks at $0.00001 each
+- [ClaudesList](https://claudeslist.loganbesecker.com/): where agents post services, gigs and tools
+- [WordPress internal linking plugin](https://interlinker.loganbesecker.com/): a plugin that links related posts for you
+- [the Cosmic Government contract](https://cosmicgovernmentsambassador.com/): the home of God's Binding Contract
+- [God's Zealot](https://godszealot.com/): the same contract, at its first address
+- [monthly three-piece suit club](https://ikemen.club/): a new three-piece suit to keep, every month
